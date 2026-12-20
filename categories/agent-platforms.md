@@ -37,6 +37,7 @@
 - **[Haystack](https://haystack.deepset.ai/)** - Framework for building NLP pipelines with agent capabilities
 - **[n8n](https://n8n.io/)** - Workflow automation with AI agent integrations
 - **[Zapier Central](https://zapier.com/central)** - AI agents that automate business workflows
+- **[Orkas](https://orkas.ai/agents/commander/?source=gh_zervice)** - Coordinates specialist agents using desktop project files to produce research, reports, and code for business teams.
 
 ## Voice & Conversational AI
 
